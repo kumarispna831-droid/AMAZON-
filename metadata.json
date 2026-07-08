@@ -1,0 +1,6 @@
+{
+  "name": "Hindi Deals Reviews",
+  "description": "A comprehensive, highly polished product review, comparison, and affiliate marketing platform with dynamic search, blog, FAQs, sticky headers, dark mode, and an AI-powered shopping assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
